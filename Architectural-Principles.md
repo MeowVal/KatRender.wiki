@@ -11,6 +11,7 @@
 * Ray tracing with spectral support (long term goal) 
 * Modding friendly
 * implement AA in the form of Jorge Jimenez SMAA or newer method or MSAA
+* Motion vectors in the base/geometry pass
 # Non-goals
 * Full Unreal-style feature parity
 * Visual scripting
