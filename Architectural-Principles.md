@@ -10,7 +10,7 @@
 * Real time GI
 * Ray tracing with spectral support (long term goal) 
 * Modding friendly
-* implement AA in the form of Jorge Jimenez SMAA or newer method
+* implement AA in the form of Jorge Jimenez SMAA or newer method or MSAA
 # Non-goals
 * Full Unreal-style feature parity
 * Visual scripting
