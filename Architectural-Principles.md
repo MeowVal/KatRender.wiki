@@ -8,7 +8,7 @@
 * Modern rendering techniques
 * Rasterization  
 * Real time GI
-* Ray tracing with spectral support
+* Ray tracing with spectral support (long term goal) 
 * Modding friendly
 # Non-goals
 * Full Unreal-style feature parity
